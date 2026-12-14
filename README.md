@@ -37,7 +37,7 @@ Agentic coding systems · homelab infrastructure · game worlds that run themsel
 
 If something here saved you time, you can feed the fleet.
 
-**Bitcoin:** `1CHhzHHwt8AbQDqQmNnpBbMmZ8Setxr75K`
+**Bitcoin:** `bc1q3wsw05j3v326zaj8qkvgtpkqf7g7q92g6uchea`
 
 **Cash App:** [$ehumps](https://cash.app/$ehumps)
 
